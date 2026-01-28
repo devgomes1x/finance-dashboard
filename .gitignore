@@ -5,7 +5,8 @@
 # Build outputs
 dist/
 build/
-*.dist
+.next/
+out/
 
 # Environment variables
 .env
@@ -104,3 +105,7 @@ temp/
 *.db
 *.sqlite
 *.sqlite3
+
+# Manus specific (remove if using)
+.manus-logs/
+attached_assets/
