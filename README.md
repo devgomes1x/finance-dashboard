@@ -169,19 +169,6 @@ Crie um arquivo `.env.local` na raiz do projeto (opcional):
 VITE_API_URL=http://localhost:3001
 ```
 
-### Customização de Cores
-
-As cores do dashboard podem ser customizadas no arquivo `client/src/index.css`:
-
-```css
-:root {
-  --primary: oklch(0.35 0.15 258);
-  --success: oklch(0.6 0.15 142);
-  --warning: oklch(0.75 0.15 70);
-  /* ... mais cores */
-}
-```
-
 ## 🤝 Contribuindo
 
 Contribuições são bem-vindas! Para contribuir:
